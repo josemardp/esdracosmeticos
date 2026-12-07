@@ -178,6 +178,7 @@ O Mentor de Projetos foi aposentado em 16/11/2026. O que estava aberto nele veio
 
 - [ ] Esdra validar no celular a home, a loja, um produto, a sacola, o login e Minha conta [act-015]
 - [ ] Consulta so de leitura das tabelas do ERP em producao (cash_movements, financial_categories, cost_centers, abandoned_carts); se existirem, exportar e apagar com o sim do Josemar; regenerar types.ts [act-018]
+  - 07/12/2026: o projeto Supabase esta pausado desde 19/11 (status `INACTIVE` na CLI), entao nao da para consultar nem apagar sem reativar; nada foi reativado nem apagado. O esquema exportado de producao em 18/11 (antes da pausa) tem 16 tabelas em `public` e 9 funcoes, e nenhuma das 4 tabelas acima: na pratica elas nao existem e nao ha o que exportar nem apagar. Sobra so o `src/integrations/supabase/types.ts` desatualizado (ainda descreve as 4). Proposta: deixar como esta ate o arquivamento, ou, com o sim do Josemar, reativar por pouco tempo, rodar a consulta, regenerar o `types.ts` e pausar de novo. Redirecionamento conferido por `curl` em 07/12: 307 para a vitrine e 200 no destino
 
 ### Decisões recentes registradas no Mentor
 
